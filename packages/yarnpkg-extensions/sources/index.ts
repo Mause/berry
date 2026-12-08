@@ -1074,4 +1074,13 @@ export const packageExtensions: Array<[string, PackageExtensionData]> = [
       typescript: optionalPeerDep,
     },
   }],
+  // https://github.com/mscdex/ssh2/pull/1379
+  [`ssh2@*`, {
+    peerDependencies: {
+      `node-gyp`: `*`,
+    },
+    peerDependenciesMeta: {
+      `node-gyp`: optionalPeerDep,
+    },
+  }],   
 ];
